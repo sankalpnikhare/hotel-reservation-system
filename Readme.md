@@ -47,7 +47,7 @@ The platform provides secure authentication, email verification, cloud-based ima
 | Google OAuth 2.0 | Google authentication |
 | Cloudinary | Cloud image storage and CDN delivery |
 | bcrypt | Password hashing |
-| Nodemailer | Email verification and notifications |
+| Brevo | Email verification and notifications |
 
 ## ⚙️ Getting Started
 
