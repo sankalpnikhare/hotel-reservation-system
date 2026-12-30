@@ -83,7 +83,7 @@ passport.use(
                 process.env.GOOGLE_CLIENT_SECRET,
 
             callbackURL:
-                "http://localhost:5000/auth/google/callback"
+                "https://hotel-reservation-system-4lbv.onrender.com/auth/google/callback"
 
         },
 
